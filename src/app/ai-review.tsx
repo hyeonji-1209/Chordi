@@ -41,7 +41,7 @@ export default function AiReviewScreen() {
       setAiResult(null);
       Alert.alert(
         '이번 달 한도를 다 썼어요',
-        `AI 콘티 생성 월 ${credit.limit}회를 모두 사용했어요.\n다음 달 1일에 초기화되며, 더 필요하시면 플랜을 올려주세요.\n\n문의: hyeonjijang@weknew.com`,
+        `AI 콘티 생성 월 ${credit.limit}회를 모두 사용했어요.\n다음 달 1일에 초기화되며, 더 필요하시면 플랜을 올려주세요.\n\n문의: hyeonjijang1209@gmail.com`,
       );
       router.back();
       return;
